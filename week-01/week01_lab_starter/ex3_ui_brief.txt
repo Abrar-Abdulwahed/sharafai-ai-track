@@ -1,0 +1,9 @@
+Exercise 3 — UI/UX spec
+
+Brief: A sign-up screen for a mobile learning app for university students.
+Users sign up with name, university email, password, and major.
+The app is in Arabic (right-to-left) with English technical terms.
+
+Goal: write a prompt that returns a structured UI spec:
+components, field validations, error messages, empty/loading/error states,
+accessibility notes, and RTL layout rules — as a Markdown table.

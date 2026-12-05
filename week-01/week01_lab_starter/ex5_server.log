@@ -1,0 +1,15 @@
+2026-11-23 08:01:12 INFO  auth-service   User login success user_id=1042
+2026-11-23 08:01:45 ERROR payment-api    Timeout while calling bank gateway (5000ms) order_id=88121
+2026-11-23 08:02:03 WARN  auth-service   Password attempt failed user_id=2231
+2026-11-23 08:02:10 ERROR payment-api    Timeout while calling bank gateway (5000ms) order_id=88125
+2026-11-23 08:03:22 INFO  catalog-api    Cache refreshed items=1240
+2026-11-23 08:04:01 ERROR db-pool        Too many connections (max=100)
+2026-11-23 08:04:02 ERROR db-pool        Too many connections (max=100)
+2026-11-23 08:04:40 WARN  catalog-api    Slow query 2300ms endpoint=/products
+2026-11-23 08:05:15 ERROR auth-service   JWT signature invalid user_id=3310
+2026-11-23 08:06:30 INFO  payment-api    Payment captured order_id=88130
+2026-11-23 08:07:02 ERROR payment-api    Timeout while calling bank gateway (5000ms) order_id=88133
+2026-11-23 08:07:45 ERROR db-pool        Too many connections (max=100)
+2026-11-23 08:08:10 WARN  auth-service   Password attempt failed user_id=2231
+2026-11-23 08:09:00 ERROR catalog-api    NullPointerException in ProductMapper line 88
+2026-11-23 08:09:30 INFO  auth-service   User logout user_id=1042

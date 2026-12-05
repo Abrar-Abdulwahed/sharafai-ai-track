@@ -1,0 +1,3 @@
+Exercise 5 — Log analysis
+Goal: write a prompt that extracts ERROR lines from ex5_server.log, groups them by service and error type,
+counts them, ranks by severity/frequency, and returns valid JSON with a short root-cause hypothesis for each group.
